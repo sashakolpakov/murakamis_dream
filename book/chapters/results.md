@@ -1320,6 +1320,8 @@ No equality with the full A-polynomial, no factor multiplicity,
 and no identification of the entire recurrence ideal is claimed.
 Ordinary resonances and knots outside the covered classes remain
 separate questions.
+For a worked example of multiplicity in a specialized recurrence, see
+[the case of \(8_{11}\) in the methods chapter](methods.md#a-repeated-factor-in-a-hyperbolic-knot).
 
 ## Comparing the result with other volume statements
 

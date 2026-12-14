@@ -1058,15 +1058,13 @@ is not a knot invariant; it shows why an omitted scalar can
 interchange \(L-1\) and \(L+1\). The reduced/full-state conversion
 in the actual proof retains its meridian factors and shift signs.
 
-Prior recurrence results include [Garoufalidis and Lê on colored-Jones q-holonomicity](https://arxiv.org/abs/math/0309214) and [Brown, Dimofte, Garoufalidis, and Geer on the ADO family](https://arxiv.org/abs/2005.08176). The latter's Theorem 4.4 retains an explicit framing and variable substitution. [Wilf and Zeilberger's multisum theory](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/multiwz.html) provides the general creative-telescoping background. The local finite-source proof retains the actual boundary and root-normal data. These references do not supply a general identification of the classical geometric component. The proposed characteristic/deformation comparison is formulated in [Garoufalidis's 2004 paper](https://arxiv.org/abs/math/0306230).
+Brown, Dimofte, Garoufalidis, and Geer prove that the ADO family has level-independent recurrences and transport them to colored-Jones recurrences with explicit framing and variable changes. Willetts gives the converse for knots, so a colored-Jones recurrence supplies an all-level ADO equation after matching conventions. Garoufalidis and Lê establish q-holonomicity for the colored Jones function, and Wilf and Zeilberger give the general creative-telescoping background. [ADO recurrences, Theorems 4.3–4.4](https://arxiv.org/abs/2005.08176) · [Willetts, Theorem 73 and Remark 74](https://ems.press/content/serial-article-files/36907#page=39) · [Colored-Jones q-holonomicity](https://arxiv.org/abs/math/0309214) · [Multisum theory](https://sites.math.rutgers.edu/~zeilberg/mamarim/mamarimhtml/multiwz.html)
 
 Here *q-holonomic* describes a finiteness property of a module of q-difference equations; in the present one-variable application it supplies a nonzero finite-order recurrence. Creative telescoping eliminates internal summation indices. Its basic mechanism is an identity
 \[
  P\,a(j,k)=B(j,k+1)-B(j,k).
 \]
 Summing over a fixed finite interval \(k=r,\ldots,s\) leaves \(B(j,s+1)-B(j,r)\). These boundary terms vanish only when the actual summand or certificate makes them vanish. If the support depends on \(j\), shifting \(j\) also changes the summation endpoints. The [finite-source annihilator proof](../../notes/finite_sum_annihilator.md) retains those finite boundaries before specialization.
-
-The external results have different roles: Garoufalidis–Lê prove q-holonomicity from the colored-Jones state sum; Brown–Dimofte–Garoufalidis–Geer prove a level-independent ADO family statement in Theorem 4.3 and the specified comparison with colored-Jones recurrences in Theorem 4.4. Their §1.1 also explains why level-dependent periodic recurrences are insufficient. These are recurrence results, not volume or classical-factor conclusions for an arbitrary source.
 
 The [geometric-characteristic theorem](../../docs/papers/meridian-expansions.pdf) proves a factor statement under its full asymptotic hypotheses: the selected geometric irreducible factor divides the first nonzero classical symbol of every genuine all-level annihilator. It does not identify every factor, multiplicity, or the complete annihilator ideal. The [moving-meridian argument](../../docs/papers/moving-meridian-sources.pdf) supplies the actual state on its specified shrinking meridian neighborhood. The domain and derivative control are essential when substituting an asymptotic expansion into a recurrence.
 
@@ -1102,6 +1100,16 @@ agree through order \(k\) at \(M=1\). Equality of a prescribed
 finite collection of derivatives therefore does not identify
 the whole curve. These are illustrative curves, not asserted
 knot A-polynomials.
+
+### A repeated factor in a hyperbolic knot
+
+The AJ comparison asks how the specialized minimal colored-Jones recurrence relates to the classical \(A\)-polynomial. For the hyperbolic knot \(8_{11}\), Acuña computes an order-13 minimal recurrence whose symbol, after removing meridian-only content, is
+\[
+ (L+M^6)A(M,L).
+\]
+The trefoil factor \(L+M^6\) already occurs once in \(A\), so it occurs twice in the symbol. Equality with multiplicities (strong AJ) fails, and equality of the underlying curves (weak AJ) holds for this knot. Li, Li, and Sun find an extra curve component in marked Whitehead doubles of torus knots, giving counterexamples to weak AJ among satellite knots. [Garoufalidis's AJ formulation](https://arxiv.org/abs/math/0306230) · [Acuña, §4](https://arxiv.org/html/2611.26905v1#S4) · [Li, Li, and Sun](https://arxiv.org/abs/2611.24826v1)
+
+After removing meridian-only content and setting \(M=1\), the symbol for \(8_{11}\) becomes \((L-1)(L+1)^{12}\) up to a nonzero constant. The trefoil germ and the hyperbolic germ both pass through \((1,-1)\). The logarithmic tangent of \(L=-M^6\) is \(6\), and the hyperbolic cusp shape is nonreal. This gives a concrete example of why the geometric factor statement retains a moving meridian. The proof of that statement applies under the source and expansion hypotheses given above. [Culler’s classical polynomial table](https://homepages.math.uic.edu/~culler/Apolynomials/apolys/L108011.apoly)
 
 ## Torsors, logarithms, and the absolute volume
 

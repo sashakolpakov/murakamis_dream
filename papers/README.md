@@ -508,12 +508,13 @@ that germ with the preferred longitude by importing the separate
 nonparabolic and longitude theorems. For strict sources it uses the
 larger of the analytic and classical filling thresholds.
 
-These are distinct steps: the moving-source paper controls the entire
-finite sum and its errors; this paper constructs all orders and uses
-them in an operator identity. It does not prove that such an operator
-exists, identify the full A-polynomial or its multiplicities, or prove
-the full AJ conjecture. The expansion remains microscopic; it is not
-an asymptotic at a fixed meridian value different from one.
+The moving-source paper controls the entire finite sum and its errors.
+This paper constructs all orders on shrinking meridian neighborhoods
+and uses them in the supplied operator identity. Its conclusion concerns
+divisibility by the selected geometric factor. The guide explains the
+scope of that conclusion using Acuña's example of a repeated factor in
+the minimal recurrence for $8_{11}$.
+[Guide comparison](../book/chapters/methods.md#a-repeated-factor-in-a-hyperbolic-knot)
 
 **Volume asymptotics for trees of crossing circles.** 27 pages.
 [TeX source](circle-tree-volume/main.tex) ·

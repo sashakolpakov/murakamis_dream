@@ -8,6 +8,8 @@ The covered sources are strict Conway expressions with independently long fixed 
 
 Theorem 1.2 starts with a specified fixed finite recurrence annihilating the **whole reduced function at every sufficiently large integer level**. It proves that the first nonzero classical symbol vanishes on the analytic characteristic germ. It neither constructs an annihilator by interpolation nor asserts an equality of full recurrence ideals. The exact reduced/full gauge retains the meridian divisor and negative longitude sign. Corollary 8.1 identifies the selected geometric factor using separate marked classical theorems. For its strict class, the fixed power threshold is the maximum of the analytic and classical thresholds; no comparison between those constants is assumed.
 
+For $8_{11}$, Acuña finds that the trefoil factor of the classical $A$-polynomial occurs twice in the specialized minimal colored-Jones recurrence. Under the source hypotheses above, Corollary 8.1 gives divisibility by a selected factor. [Acuña, §4](https://arxiv.org/html/2611.26905v1#S4) · [Guide comparison](../../book/chapters/methods.md#a-repeated-factor-in-a-hyperbolic-knot)
+
 This is the last analytic step in the recurrence route, not a premise of the earlier volume proofs. The [moving-meridian source paper](../moving-meridian-sources/README.md) and [circle-tree volume paper](../circle-tree-volume/README.md) provide its analytic alternatives. The geometric factor uses the representation and longitude papers only after the analytic characteristic has been obtained.
 
 The main imports are precise and one-way:
